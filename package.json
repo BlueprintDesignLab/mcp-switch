@@ -1,0 +1,33 @@
+{
+  "name": "mcp-switch",
+  "version": "1.0.0",
+  "description": "A lightweight bridge that connects AI tools (Claude Desktop, Cursor, VS Code) to OAuth-protected APIs through the Model Context Protocol (MCP). Run locally with complete privacy - your tokens never leave your machine.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/server.js",
+    "dev": "tsx --watch src/server.ts",
+    "auth:google": "tsx src/auth/google.ts",
+    "auth:github": "tsx src/auth/github.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "googleapis": "^159.0.0",
+    "open": "^10.2.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
